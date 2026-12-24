@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas, My Skibidi</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div class="lights" id="lights"></div>
+<div id="floaters"></div>
+
+<main>
+  <section class="screen active" id="welcome">
+    <h1>Merry Christmas, My Skibidi! 🎄</h1>
+    <p>I prepared a little something for you. I hope this brings a smile to your face.</p>
+    <button id="openBtn">Open Your Christmas Surprise 💙</button>
+  </section>
+
+  <section class="screen" id="treeScreen">
+    <svg id="tree" viewBox="0 0 300 370" aria-label="Christmas tree"></svg>
+    <p>A little Christmas magic, just for you. 💙</p>
+    <small>Tap the tree for sparkles</small>
+    <button id="toEnvelope">Continue ✨</button>
+  </section>
+
+  <section class="screen" id="envScreen">
+    <p>There's a little letter waiting for you...</p>
+    <div class="envelope" id="envelope">
+      <div class="paper"></div><div class="front"></div><div class="flap"></div>
+      <div class="seal">♥</div>
+    </div>
+    <button id="letterBtn">Open Your Letter 💌</button>
+  </section>
+
+  <section class="screen" id="letterScreen">
+    <div class="stationery" id="paper"><div id="letter" aria-live="off"></div></div>
+    <div class="row">
+      <button class="small" id="pauseBtn">Pause Typing</button>
+      <button class="small" id="replayBtn">Replay Letter</button>
+      <button class="small" id="typeSoundBtn">Typing Sound: ON</button>
+    </div>
+    <div id="surprise" hidden>
+      <p>Wait... there's one more surprise for you.</p>
+      <button id="bouquetBtn">One Last Surprise 💙</button>
+    </div>
+  </section>
+
+  <section class="screen" id="bouquetScreen">
+    <svg id="bouquet" viewBox="0 0 320 400" aria-label="Blue and white flower bouquet"></svg>
+    <p>These flowers are a little reminder of how special you are to me. I hope they make your Christmas even more beautiful.</p>
+    <p>Merry Christmas, my Skibidi! 💙💐</p>
+    <button id="finalBtn">Continue 💙</button>
+  </section>
+
+  <section class="screen" id="finalScreen">
+    <h1>You're one of the beautiful parts of my year.</h1>
+    <p>Merry Christmas, Skibidi! 💙</p>
+    <button id="againBtn">Experience Again ✨</button>
+  </section>
+</main>
+
+<div class="audio">
+  <button class="small" id="musicBtn">Music: OFF</button>
+  <input type="range" id="volume" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
